@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Global Body Styling ---------- */
+body {
+  @apply bg-darkBg text-white;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* ---------- Scrollbar Styling ---------- */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+::-webkit-scrollbar-thumb {
+  background: #00ffc6;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00e6b3;
+}
+
+/* ---------- Selection Highlight ---------- */
+::selection {
+  background: #00ffc6;
+  color: #000;
+}
+
+/* ---------- Link Hover Smooth ---------- */
+a {
+  transition: all 0.2s ease-in-out;
+}
+a:hover {
+  opacity: 0.8;
+}
+
+/* ---------- Input & Button UI ---------- */
+input,
+textarea {
+  @apply bg-black/40 border border-white/20 text-white rounded-xl px-3 py-2 outline-none;
+}
+
+button {
+  transition: 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+/* ---------- Fade-in Animation ---------- */
+.fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- Glass Effect Utility ---------- */
+.glass {
+  backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
