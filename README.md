@@ -1,0 +1,1 @@
+SpeechScore is an AI-powered platform designed to evaluate communication skills with the precision and insight akin to TED Talk judges. It assesses vocal clarity, pacing, tone, body language, and audience engagement to provide speakers with objective, actionable feedback.
